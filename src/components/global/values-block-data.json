@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_global_values_block_data",
+  "info": {
+    "displayName": "Values block data"
+  },
+  "options": {},
+  "attributes": {
+    "H2_Small_Header": {
+      "type": "string"
+    },
+    "H3_Large_Header": {
+      "type": "text"
+    },
+    "P_body": {
+      "type": "blocks"
+    },
+    "mixed_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
+    },
+    "button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": true
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  }
+}

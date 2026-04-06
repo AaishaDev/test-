@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_comparison_table_data_news",
+  "info": {
+    "displayName": "Table",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "table_data": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.table-data"
+    },
+    "table_category": {
+      "type": "string"
+    }
+  }
+}

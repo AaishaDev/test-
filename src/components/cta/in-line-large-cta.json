@@ -1,0 +1,58 @@
+{
+  "collectionName": "components_cta_in_line_large_ctas",
+  "info": {
+    "displayName": "In-Line Large CTA"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "section_header": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "string"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_url": {
+      "type": "string"
+    },
+    "is_explore_demo": {
+      "type": "boolean"
+    },
+    "explore_demo_url": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  },
+  "config": {}
+}

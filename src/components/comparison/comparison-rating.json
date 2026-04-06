@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_comparison_comparison_ratings",
+  "info": {
+    "displayName": "Comparison Rating"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "feature_name": {
+      "type": "string"
+    },
+    "rating_value": {
+      "type": "decimal"
+    }
+  }
+}

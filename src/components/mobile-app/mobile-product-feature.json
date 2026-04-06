@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_mobile_app_mobile_product_features",
+  "info": {
+    "displayName": "Mobile Product Feature"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "product_data": {
+      "displayName": "Mobile Product Feature Data",
+      "type": "component",
+      "repeatable": true,
+      "component": "mobile-app.mobile-product-feature-data"
+    }
+  }
+}

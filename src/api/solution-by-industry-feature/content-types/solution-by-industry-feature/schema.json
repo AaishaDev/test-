@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solution_by_industry_features",
+  "info": {
+    "singularName": "solution-by-industry-feature",
+    "pluralName": "solution-by-industry-features",
+    "displayName": "Solution by Industry Feature",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "solutions_industry_category": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::solutions-industry-category.solutions-industry-category"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "bullet_list": {
+      "displayName": "Single Title",
+      "type": "component",
+      "repeatable": true,
+      "component": "global.single-title"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

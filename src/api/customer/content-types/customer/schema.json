@@ -1,0 +1,114 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customers",
+  "info": {
+    "singularName": "customer",
+    "pluralName": "customers",
+    "displayName": "Customer",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "customer_name": {
+      "type": "string",
+      "required": true
+    },
+    "customer_title": {
+      "type": "string",
+      "required": true
+    },
+    "company": {
+      "type": "string",
+      "required": true
+    },
+    "customer_photo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "company_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "customer_since": {
+      "type": "string"
+    },
+    "solutions": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::solution.solution"
+    },
+    "company_size": {
+      "type": "string"
+    },
+    "testimonial_quote": {
+      "type": "blocks"
+    },
+    "performance_metrics_block": {
+      "displayName": "Performance Metrics Block",
+      "type": "component",
+      "repeatable": true,
+      "component": "global.performance-metrics-block"
+    },
+    "media": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "case_study_link": {
+      "type": "string"
+    },
+    "has_quote": {
+      "type": "boolean"
+    },
+    "has_video": {
+      "type": "boolean"
+    },
+    "has_case_study": {
+      "type": "boolean"
+    },
+    "case_study_CTA": {
+      "type": "enumeration",
+      "enum": [
+        "Watch",
+        "Read",
+        "Learn More"
+      ]
+    },
+    "customer_headshot_large": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "videos",
+        "audios",
+        "files"
+      ]
+    },
+    "Video_Testimonial_block": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.video-testimonial-block"
+    },
+    "short_quote": {
+      "type": "string"
+    }
+  }
+}

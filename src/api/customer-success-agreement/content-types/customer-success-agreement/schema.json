@@ -1,0 +1,56 @@
+{
+  "kind": "singleType",
+  "collectionName": "customer_success_agreements",
+  "info": {
+    "singularName": "customer-success-agreement",
+    "pluralName": "customer-success-agreements",
+    "displayName": "Customer Success Agreement",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title_small": {
+      "type": "string",
+      "required": true
+    },
+    "title_big": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "text_content": {
+      "type": "blocks"
+    },
+    "components": {
+      "type": "dynamiczone",
+      "components": [
+        "global.cta-graphic",
+        "seo.editor",
+        "seo.seo"
+      ],
+      "required": false
+    }
+  }
+}

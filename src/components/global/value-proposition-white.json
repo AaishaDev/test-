@@ -1,0 +1,73 @@
+{
+  "collectionName": "components_global_value_proposition_whites",
+  "info": {
+    "displayName": "Value Proposition White"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text"
+    },
+    "icon_1": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "value_title_1": {
+      "type": "string",
+      "required": true
+    },
+    "value_description_1": {
+      "type": "text",
+      "required": true
+    },
+    "icon_2": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "value_title_2": {
+      "type": "string",
+      "required": true
+    },
+    "value_description_2": {
+      "type": "text",
+      "required": true
+    },
+    "icon_3": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "value_title_3": {
+      "type": "string",
+      "required": true
+    },
+    "value_description_3": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

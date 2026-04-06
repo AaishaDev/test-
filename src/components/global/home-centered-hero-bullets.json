@@ -1,0 +1,38 @@
+{
+  "collectionName": "components_global_home_centered_hero_bullets",
+  "info": {
+    "displayName": "Home Centered Hero Bullets",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "H1_Title": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "text"
+    },
+    "bullets_text": {
+      "type": "blocks"
+    },
+    "pre_button_text": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "media": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    }
+  }
+}

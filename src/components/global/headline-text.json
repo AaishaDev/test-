@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_global_headline_texts",
+  "info": {
+    "displayName": "Headline - Text"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "text": {
+      "type": "string"
+    },
+    "underline": {
+      "type": "boolean"
+    },
+    "font_size": {
+      "type": "integer"
+    },
+    "text_color": {
+      "type": "string"
+    }
+  }
+}

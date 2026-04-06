@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_product_product_feature_tabs",
+  "info": {
+    "displayName": "Product Feature Tab(Repeatable Component)",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "feature_on_tab_title": {
+      "type": "string"
+    },
+    "feature_on_tab_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "selected_feature_on_tab_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "caption_on_tab": {
+      "type": "string"
+    },
+    "selected_tab_features": {
+      "type": "component",
+      "repeatable": true,
+      "component": "accordion.accordion-selected-features"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_generic_image_blocks",
+  "info": {
+    "displayName": "Image Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

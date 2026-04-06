@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_layout_margins",
+  "info": {
+    "displayName": "margin"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "desktop": {
+      "type": "integer"
+    },
+    "mobile": {
+      "type": "integer"
+    }
+  }
+}

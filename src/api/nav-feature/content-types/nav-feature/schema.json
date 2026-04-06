@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "nav_features",
+  "info": {
+    "singularName": "nav-feature",
+    "pluralName": "nav-features",
+    "displayName": "Nav - Product",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "icon": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "pageurl": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::feature.feature"
+    }
+  }
+}

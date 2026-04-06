@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_global_performance_metrics_blocks",
+  "info": {
+    "displayName": "Performance Metrics Block"
+  },
+  "options": {},
+  "attributes": {
+    "number": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  }
+}

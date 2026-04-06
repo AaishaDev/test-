@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_faq_fa_qs",
+  "info": {
+    "displayName": "FAQs"
+  },
+  "options": {},
+  "attributes": {
+    "question": {
+      "type": "text"
+    },
+    "answer": {
+      "type": "richtext"
+    }
+  },
+  "config": {}
+}

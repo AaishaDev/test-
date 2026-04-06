@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_comparison_comparison_company_ratings",
+  "info": {
+    "displayName": "Comparison Company Ratings",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "ratings": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.comparison-rating"
+    },
+    "icon": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

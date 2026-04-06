@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_pricing_pricing_packages",
+  "info": {
+    "displayName": "pricing_package",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "pricing_data": {
+      "displayName": "pricing_data",
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.pricing-data"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "collectionName": "components_global_embeds_4_videos",
+  "info": {
+    "displayName": "Embeds_4_Videos",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "H2_small_header": {
+      "type": "string"
+    },
+    "H3_large_header": {
+      "type": "string"
+    },
+    "Body_text": {
+      "type": "text"
+    },
+    "CTA_button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    },
+    "Default_video": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    },
+    "supporting_videos_pick_3s": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    },
+    "published": {
+      "type": "boolean"
+    }
+  }
+}

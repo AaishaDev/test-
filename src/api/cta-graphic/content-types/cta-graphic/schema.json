@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cta_graphics",
+  "info": {
+    "singularName": "cta-graphic",
+    "pluralName": "cta-graphics",
+    "displayName": "CTAGraphic",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn_left_text": {
+      "type": "string"
+    },
+    "btn_left_url": {
+      "type": "string"
+    },
+    "btn_right_text": {
+      "type": "string"
+    },
+    "btn_right_url": {
+      "type": "string"
+    }
+  }
+}

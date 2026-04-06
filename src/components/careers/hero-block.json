@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_careers_hero_blocks",
+  "info": {
+    "displayName": "Hero Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "social_media": {
+      "displayName": "Social Media",
+      "type": "component",
+      "repeatable": true,
+      "component": "careers.social-media"
+    },
+    "image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

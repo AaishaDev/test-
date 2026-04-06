@@ -1,0 +1,60 @@
+{
+  "collectionName": "components_faq_faq_block_structureds",
+  "info": {
+    "displayName": "FAQ Block V2"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "overline": {
+      "type": "string"
+    },
+    "section_headline": {
+      "type": "string"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_url": {
+      "type": "string"
+    },
+    "faqs": {
+      "type": "component",
+      "component": "faq.fa-qs",
+      "repeatable": true
+    },
+    "subtext": {
+      "type": "string"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  },
+  "config": {}
+}

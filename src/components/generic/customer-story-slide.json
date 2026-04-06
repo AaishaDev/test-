@@ -1,0 +1,60 @@
+{
+  "collectionName": "components_generic_customer_story_slides",
+  "info": {
+    "displayName": "Customer Story Slide",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "cover": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "quote": {
+      "type": "text",
+      "required": true
+    },
+    "number_left": {
+      "type": "string",
+      "required": true
+    },
+    "description_left": {
+      "type": "text",
+      "required": true
+    },
+    "number_right": {
+      "type": "string",
+      "required": true
+    },
+    "description_right": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

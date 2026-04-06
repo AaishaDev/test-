@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_trusted_by_logos_with_hover_quote_cards",
+  "info": {
+    "displayName": "Trusted By Logos with Hover Quote Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "customers": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::customer.customer"
+    },
+    "published": {
+      "type": "boolean"
+    }
+  }
+}

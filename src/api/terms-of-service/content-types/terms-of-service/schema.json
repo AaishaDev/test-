@@ -1,0 +1,62 @@
+{
+  "kind": "singleType",
+  "collectionName": "terms_of_services",
+  "info": {
+    "singularName": "terms-of-service",
+    "pluralName": "terms-of-services",
+    "displayName": "Terms of Service",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title_small": {
+      "type": "string"
+    },
+    "title_big": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "text_content": {
+      "type": "richtext"
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "components": {
+      "type": "dynamiczone",
+      "components": [
+        "global.cta-graphic",
+        "seo.editor",
+        "seo.seo"
+      ]
+    }
+  }
+}

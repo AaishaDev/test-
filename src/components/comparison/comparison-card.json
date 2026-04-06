@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_comparison_comparison_cards",
+  "info": {
+    "displayName": "Comparison Card",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "Card": {
+      "displayName": "Card",
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.card"
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

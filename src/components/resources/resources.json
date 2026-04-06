@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_resources_resources",
+  "info": {
+    "displayName": "Resources"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "section_headline": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "string"
+    },
+    "blog": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog.blog"
+    }
+  },
+  "config": {}
+}

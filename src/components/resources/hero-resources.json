@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_resources_hero_resources",
+  "info": {
+    "displayName": "Hero Resources"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "artical_resource_cat_name": {
+      "type": "string"
+    },
+    "select_blog": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog.blog"
+    },
+    "podcast_resource_cat_name": {
+      "type": "string"
+    },
+    "select_podcast": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::podcast.podcast"
+    },
+    "youtube_resource_cat_name": {
+      "type": "string"
+    },
+    "select_youtube": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::youtube.youtube"
+    }
+  }
+}

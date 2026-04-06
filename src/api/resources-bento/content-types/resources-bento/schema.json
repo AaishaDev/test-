@@ -1,0 +1,61 @@
+{
+  "kind": "collectionType",
+  "collectionName": "resources_bentos",
+  "info": {
+    "singularName": "resources-bento",
+    "pluralName": "resources-bentos",
+    "displayName": "Resources_Bento",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Placement": {
+      "type": "enumeration",
+      "enum": [
+        "vertical_312x670",
+        "horizontal_904x312",
+        "rectangle_430x312",
+        "square_312x312"
+      ]
+    },
+    "Title_text": {
+      "type": "string"
+    },
+    "CTA_button": {
+      "type": "enumeration",
+      "enum": [
+        "LEARN",
+        "READ",
+        "WATCH",
+        "LISTEN"
+      ]
+    },
+    "Thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "url": {
+      "type": "string"
+    },
+    "box_category": {
+      "type": "string"
+    },
+    "text_color": {
+      "type": "enumeration",
+      "enum": [
+        "navy",
+        "white"
+      ]
+    }
+  }
+}

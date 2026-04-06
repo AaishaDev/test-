@@ -1,0 +1,69 @@
+{
+  "collectionName": "components_global_in_line_ctas",
+  "info": {
+    "displayName": "In-Line CTA",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "cta_headline": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "string"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_url": {
+      "type": "string"
+    },
+    "button_text2": {
+      "type": "string"
+    },
+    "button_url2": {
+      "type": "string"
+    },
+    "media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  },
+  "config": {}
+}

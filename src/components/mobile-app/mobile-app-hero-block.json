@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_mobile_app_mobile_app_hero_blocks",
+  "info": {
+    "displayName": "Mobile App Hero Block"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "googlestoreurl": {
+      "type": "string"
+    },
+    "applestoreurl": {
+      "type": "string"
+    },
+    "image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

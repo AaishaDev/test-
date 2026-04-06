@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_global_global_customer_story_sliders",
+  "info": {
+    "displayName": "Global Customer Story Slider",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {    "published": {
+    "type": "boolean",
+    "default": false
+  },
+    "customer_story_slider": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::customer-story-slider.customer-story-slider"
+    }
+  }
+}

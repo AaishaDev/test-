@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_podcasts_select_all_podcasts",
+  "info": {
+    "displayName": "Select All Podcast"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "select_all_podcasts": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::podcast.podcast"
+    }
+  }
+}

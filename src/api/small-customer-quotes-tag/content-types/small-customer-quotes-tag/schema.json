@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "small_customer_quotes_tags",
+  "info": {
+    "singularName": "small-customer-quotes-tag",
+    "pluralName": "small-customer-quotes-tags",
+    "displayName": "Small Customer Quotes Tags",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "tag_name": {
+      "type": "string"
+    },
+    "tag_description": {
+      "type": "string"
+    }
+  }
+}

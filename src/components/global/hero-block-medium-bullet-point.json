@@ -1,0 +1,56 @@
+{
+  "collectionName": "components_global_hero_block_medium_bullet_points",
+  "info": {
+    "displayName": "Hero Block Medium Bullet Point",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title_small": {
+      "type": "string"
+    },
+    "title_big": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_url": {
+      "type": "string"
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bullet_point": {
+      "type": "component",
+      "repeatable": true,
+      "component": "generic.text"
+    }
+  }
+}

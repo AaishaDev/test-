@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_global_customers_show_cases",
+  "info": {
+    "displayName": "Customer Video Carousel",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "small_header": {
+      "type": "string"
+    },
+    "big_header": {
+      "type": "string"
+    },
+    "subtext": {
+      "type": "blocks"
+    },
+    "button_text": {
+      "type": "string"
+    },
+    "button_url": {
+      "type": "string"
+    },
+    "customers": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::customer.customer"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    }
+  }
+}

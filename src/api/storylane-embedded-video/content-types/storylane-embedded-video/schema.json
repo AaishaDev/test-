@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "storylane_embedded_videos",
+  "info": {
+    "singularName": "storylane-embedded-video",
+    "pluralName": "storylane-embedded-videos",
+    "displayName": "embeds",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "demo_ID": {
+      "type": "string"
+    },
+    "code": {
+      "type": "richtext"
+    },
+    "position": {
+      "type": "enumeration",
+      "enum": [
+        "default",
+        "top-left",
+        "top-right",
+        "top-center",
+        "middle-left",
+        "middle-right",
+        "middle-center",
+        "bottom-left",
+        "bottom-right",
+        "bottom-center"
+      ]
+    },
+    "video_dimensions": {
+      "type": "json"
+    },
+    "embed_type": {
+      "type": "string"
+    },
+    "oembed": {
+      "type": "customField",
+      "customField": "plugin::oembed.oembed"
+    }
+  }
+}

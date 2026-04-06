@@ -1,0 +1,49 @@
+# fly.toml app configuration file generated for solace-fieldpulse on 2024-06-17T20:04:08+02:00
+#
+# See https://fly.io/docs/reference/configuration/ for information about how to use this file.
+#
+
+app = 'solace-fieldpulse'
+primary_region = 'dfw'
+
+[build]
+
+[env]
+  ADMIN_JWT_SECRET = 'JsFG4zLmK5JtL8CvJ9P7VQ==pTbC7Q'
+  API_TOKEN_SALT = 'Ew2nGj6Kt8S7JpUlQ4VsMg==vRcM4P'
+  APP_KEYS = 'Rq3X2eL5VmP8TqKvS6GtNw==ZfK7L,aYtN3pLfQ6RgRmCtV8PsXw==kTbD9M,Pb8R5tLsK2PjXqLwW6HsN==yQtN3P,Ja3G4vLnQ5JtKmVwP8SpNw==pYcT7L'
+  AWS_ACCESS_KEY_ID = 'ec4f16ad3c0a90fcf83f9619816def59'
+  AWS_ENDPOINT_URL_S3 = 'https://5b00fe6f1d16c652bee47561fa68c208.r2.cloudflarestorage.com'
+  CF_PUBLIC_ACCESS_URL = 'https://fieldpulse.solace.digital'
+  AWS_REGION = 'auto'
+  AWS_SECRET_ACCESS_KEY = 'b8996ec777b7416a7749c3d1c1f39d3a9198f0826adde7e4f989c0f09d0688eb'
+  BUCKET_NAME = 'solace-fieldpulse'
+  DATABASE_CLIENT = 'sqlite'
+  DATABASE_FILENAME = 'db/data.db'
+  DATABASE_PASSWORD = 'UFcbSaC6Jc9Wd7J'
+  # DATABASE_CLIENT = 'postgres'
+  # DATABASE_HOST = 'solace-fieldpulse-db.internal'
+  # DATABASE_NAME = 'solace-fieldpulse'
+  # DATABASE_PORT = '5432'
+  # DATABASE_USERNAME = 'postgres'
+  HOST = '0.0.0.0'
+  JWT_SECRET = 'Yx4N2hK5KmCtQ8PvR6JsXw==jFkT8Q'
+  PORT = '1337'
+  TRANSFER_TOKEN_SALT = 'Vm2G6jKlR5PqZtL8W6TnMw==gQcM3P'
+
+[[mounts]]
+  source = 'app'
+  destination = '/server/app/db'
+
+[http_service]
+  internal_port = 1337
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+  processes = ['app']
+
+[[vm]]
+  memory = '1gb'
+  cpu_kind = 'shared'
+  cpus = 1

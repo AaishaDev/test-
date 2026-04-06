@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_resources_select_latest_youtubes",
+  "info": {
+    "displayName": "Select Latest Youtube",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "view_all_link": {
+      "type": "string"
+    },
+    "select_lastest_youtubes": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::youtube.youtube"
+    }
+  }
+}

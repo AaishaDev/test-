@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_comparison_testimonial_block_component_repeatable_s",
+  "info": {
+    "displayName": "Testimonial Block Component (repeatable)"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "testimonial": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.testimonial-block-component"
+    }
+  }
+}

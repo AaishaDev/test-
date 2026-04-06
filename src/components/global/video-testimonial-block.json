@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_global_video_testimonial_blocks",
+  "info": {
+    "displayName": "Video_Testimonial_block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "media": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "videos",
+        "images"
+      ]
+    }
+  }
+}

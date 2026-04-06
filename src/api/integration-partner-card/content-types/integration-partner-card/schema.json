@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "integration_partner_cards",
+  "info": {
+    "singularName": "integration-partner-card",
+    "pluralName": "integration-partner-cards",
+    "displayName": "Integration / Partner Card",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "partner_name": {
+      "type": "blocks"
+    },
+    "partner_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "caption": {
+      "type": "blocks"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    }
+  }
+}

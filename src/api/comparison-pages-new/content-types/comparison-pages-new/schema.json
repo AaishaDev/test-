@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "comparison_pages_news",
+  "info": {
+    "singularName": "comparison-pages-new",
+    "pluralName": "comparison-pages-news",
+    "displayName": "Comparison_tables",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "intro_text": {
+      "type": "blocks"
+    },
+    "featured_categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::g2-categories-new.g2-categories-new"
+    },
+    "featured_competitors": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::competitor-new.competitor-new"
+    }
+  }
+}

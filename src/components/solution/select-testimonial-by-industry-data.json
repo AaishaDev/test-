@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_solution_select_testimonial_by_industry_data",
+  "info": {
+    "displayName": "Select Testimonial by Industrys",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "solutions_testimonial_by_industrys": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::solutions-testimonial-by-industry-data.solutions-testimonial-by-industry-data"
+    }
+  }
+}

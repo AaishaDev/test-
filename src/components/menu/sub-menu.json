@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_menu_sub_menus",
+  "info": {
+    "displayName": "Sub Menu"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "is_grid": {
+      "type": "boolean"
+    },
+    "menu_items": {
+      "type": "component",
+      "component": "menu.menu-item",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

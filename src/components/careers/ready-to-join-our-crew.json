@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_careers_ready_to_join_our_crews",
+  "info": {
+    "displayName": "Ready to Join Our Crew"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_blogs_select_latest_single_blogs",
+  "info": {
+    "displayName": "Select Latest Single Blog",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "select_latest_blog": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog.blog"
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

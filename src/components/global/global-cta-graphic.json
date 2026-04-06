@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_global_global_cta_graphics",
+  "info": {
+    "displayName": "Global CTA",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "cta_graphic": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::cta-graphic.cta-graphic"
+    }
+  }
+}

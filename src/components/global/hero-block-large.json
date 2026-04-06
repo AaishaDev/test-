@@ -1,0 +1,72 @@
+{
+  "collectionName": "components_global_hero_block_larges",
+  "info": {
+    "displayName": "Hero Block Large",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": false
+    },
+    "rating": {
+      "type": "string"
+    },
+    "left_btn_text": {
+      "type": "string"
+    },
+    "left_btn_url": {
+      "type": "string"
+    },
+    "right_btn_text": {
+      "type": "string"
+    },
+    "right_btn_url": {
+      "type": "string"
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "eyebrow": {
+      "type": "string"
+    },
+    "carousel_slides": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

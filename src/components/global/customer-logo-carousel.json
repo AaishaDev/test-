@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_global_customer_logo_carousels",
+  "info": {
+    "displayName": "Customer Logo Carousel"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "g2_rating": {
+      "type": "component",
+      "component": "ratings.g2-rating",
+      "repeatable": false
+    },
+    "customer_companies": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::customer-company.customer-company"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    }
+  },
+  "config": {}
+}

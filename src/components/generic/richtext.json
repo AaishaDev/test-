@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_generic_rich_texts",
+  "info": {
+    "displayName": "rich text",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "bullet": {
+      "type": "blocks"
+    }
+  }
+}

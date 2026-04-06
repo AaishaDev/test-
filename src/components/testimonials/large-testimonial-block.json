@@ -1,0 +1,63 @@
+{
+  "collectionName": "components_testimonials_large_testimonial_blocks",
+  "info": {
+    "displayName": "Large Testimonial Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "headline": {
+      "type": "string"
+    },
+    "testimonial_text": {
+      "type": "richtext"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_role": {
+      "type": "string"
+    },
+    "star_rating": {
+      "type": "integer"
+    },
+    "customer_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "data_1_text": {
+      "type": "string"
+    },
+    "data_2_text": {
+      "type": "string"
+    },
+    "grid_background": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "data_1_number": {
+      "type": "string"
+    },
+    "data_2_number": {
+      "type": "string"
+    }
+  }
+}

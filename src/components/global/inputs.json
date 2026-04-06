@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_global_inputs",
+  "info": {
+    "displayName": "Inputs"
+  },
+  "options": {},
+  "attributes": {
+    "form_title": {
+      "type": "string"
+    },
+    "form_description": {
+      "type": "text"
+    },
+    "CTA_button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_features",
+  "info": {
+    "singularName": "product-feature",
+    "pluralName": "product-features",
+    "displayName": "Product Feature Menu",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    },
+    "image_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "image_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "is_cover": {
+      "type": "boolean",
+      "default": false
+    },
+    "columns": {
+      "type": "enumeration",
+      "enum": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "default": "c3",
+      "required": true
+    }
+  }
+}

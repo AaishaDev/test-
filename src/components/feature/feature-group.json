@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_feature_groups",
+  "info": {
+    "displayName": "Feature Group"
+  },
+  "options": {},
+  "attributes": {
+    "feature_group_label": {
+      "type": "string"
+    },
+    "product_features": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::feature.feature"
+    },
+    "selected_feature_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

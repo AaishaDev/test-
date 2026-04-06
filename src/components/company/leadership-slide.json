@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_company_leadership_slides",
+  "info": {
+    "displayName": "Leadership Slide",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "full_name": {
+      "type": "string",
+      "required": true,
+      "maxLength": 43,
+      "minLength": 3
+    },
+    "job_position": {
+      "type": "string",
+      "required": true,
+      "default": "Employee"
+    },
+    "linked_in_url": {
+      "type": "string"
+    }
+  }
+}

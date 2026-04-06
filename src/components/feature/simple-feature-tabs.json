@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_feature_simple_feature_tabs",
+  "info": {
+    "displayName": "simple_feature_tabs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "H2_small_header": {
+      "type": "string"
+    },
+    "H3_large_header": {
+      "type": "string"
+    },
+    "p_subtext": {
+      "type": "string"
+    },
+    "feature_types": {
+      "displayName": "feature_types",
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.feature-types"
+    },
+    "published": {
+      "type": "boolean"
+    }
+  }
+}

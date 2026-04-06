@@ -1,0 +1,120 @@
+{
+  "kind": "collectionType",
+  "collectionName": "custom_landing_pages",
+  "info": {
+    "singularName": "custom-landing-page",
+    "pluralName": "custom-landing-pages",
+    "displayName": "Custom landing page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "custom_zone": {
+      "type": "dynamiczone",
+      "components": [
+        "global.product-feature-block",
+        "testimonials.large-testimonial-block",
+        "sliders.testimonial-slider",
+        "feature.challenge-progress-block",
+        "global.social-proof-component",
+        "feature.info-hero-block",
+        "global.button",
+        "global.challenge-progress",
+        "global.cta-graphic-with-image",
+        "global.cta-graphic",
+        "global.customer-story-slider",
+        "global.embedded-video",
+        "global.global-cta-graphic",
+        "global.global-customer-story-slider",
+        "global.hero-block-image",
+        "global.hero-block-large",
+        "global.hero-block-medium-bullet-point",
+        "global.hero-block-medium",
+        "global.icon-box",
+        "global.integrations",
+        "global.large-testimonial-image-left-block",
+        "global.large-testimonial-image-right",
+        "global.logos-carousel",
+        "global.numbers",
+        "global.product-core-features",
+        "global.product-feature-block-content",
+        "global.product-feature",
+        "global.product-summary-block",
+        "global.single-title",
+        "global.three-cta-blocks",
+        "global.title-description-image",
+        "global.value-proposition-white",
+        "layout.margin",
+        "accordion.product-features-tabs-accordion-repeatable",
+        "global.headline-text",
+        "comparison.card",
+        "comparison.comparison-card",
+        "comparison.comparison-company-ratings-repeatable",
+        "comparison.comparison-company-ratings",
+        "comparison.comparison-rating",
+        "comparison.comparison-table-new",
+        "comparison.comparison-table-repeatable",
+        "comparison.comparison-table",
+        "comparison.competitor-score-new",
+        "comparison.table-data-new",
+        "comparison.table-data",
+        "comparison.testimonial-block-component-repeatable",
+        "comparison.testimonial-block-component",
+        "comparison.testimonial",
+        "feature.simple-feature-tabs",
+        "global.gated-tool",
+        "pricing.supercharge-your-experience",
+        "pricing.pricing-package",
+        "global.home-centered-hero-bullets",
+        "global.values-block-v2",
+        "global.resources-bento-component-v2",
+        "global.homepage-hero-centered",
+        "global.in-line-cta",
+        "global.feature-tabs-ui-images",
+        "global.embed-4-videos-v2",
+        "global.customer-video-carousel",
+        "global.2-column-content",
+        "faq.faq-block-structured",
+        "cta.in-line-large-cta",
+        "blogs.related-blogs",
+        "global.customer-logo-carousel"
+      ]
+    },
+    "slug": {
+      "type": "uid"
+    },
+    "Follow": {
+      "type": "enumeration",
+      "default": "Yes",
+      "enum": [
+        "Yes",
+        "No"
+      ]
+    },
+    "meta_title": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "string"
+    },
+    "canonical": {
+      "type": "string"
+    },
+    "index": {
+      "type": "boolean"
+    },
+    "v2": {
+      "type": "boolean"
+    },
+    "new_nav": {
+      "type": "boolean"
+    }
+  }
+}

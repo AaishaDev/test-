@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_global_logos_carousels",
+  "info": {
+    "displayName": "Logos Carousel",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "logos": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    }
+  }
+}

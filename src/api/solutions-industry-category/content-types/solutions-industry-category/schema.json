@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solutions_industry_categories",
+  "info": {
+    "singularName": "solutions-industry-category",
+    "pluralName": "solutions-industry-categories",
+    "displayName": "Solutions Industry Category",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_menu_nav_items_s",
+  "info": {
+    "displayName": "Nav Items "
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "sub_menu": {
+      "type": "component",
+      "component": "menu.sub-menu",
+      "repeatable": true
+    },
+    "feature_item": {
+      "type": "component",
+      "component": "menu.feature-item",
+      "repeatable": false
+    },
+    "social_links": {
+      "type": "component",
+      "component": "social.social-links",
+      "repeatable": true
+    },
+    "cta_left": {
+      "type": "component",
+      "component": "cta.cta-button",
+      "repeatable": true
+    },
+    "cta_right": {
+      "type": "component",
+      "component": "cta.cta-button",
+      "repeatable": false
+    },
+    "bottom_text": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

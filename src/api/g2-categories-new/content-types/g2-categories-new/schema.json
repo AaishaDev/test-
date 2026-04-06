@@ -1,0 +1,22 @@
+{
+  "kind": "collectionType",
+  "collectionName": "g2_categories_news",
+  "info": {
+    "singularName": "g2-categories-new",
+    "pluralName": "g2-categories-news",
+    "displayName": "Comparison_G2 Categories",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    }
+  }
+}

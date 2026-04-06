@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_accordion_select_feature_tabs",
+  "info": {
+    "displayName": "Select Feature Tabs",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "accordion_tabs_static": {
+      "type": "component",
+      "repeatable": true,
+      "component": "accordion.product-feat-tabs"
+    },
+    "tab": {
+      "type": "string"
+    },
+    "sector_title": {
+      "type": "string"
+    },
+    "sector_description": {
+      "type": "string"
+    }
+  }
+}

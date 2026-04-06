@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_global_large_testimonial_image_left_blocks",
+  "info": {
+    "displayName": "Large Testimonial - Image Left",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "quote": {
+      "type": "text",
+      "required": true
+    },
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "role": {
+      "type": "string",
+      "required": true
+    },
+    "btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "rating": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

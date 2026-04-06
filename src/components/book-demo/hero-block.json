@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_book_demo_hero_blocks",
+  "info": {
+    "displayName": "Hero Block"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "articletitle": {
+      "type": "string"
+    },
+    "selectarticle": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog.blog"
+    },
+    "selectpodcast": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::podcast.podcast"
+    },
+    "selectyoutube": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::youtube.youtube"
+    }
+  }
+}

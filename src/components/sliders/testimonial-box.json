@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_sliders_testimonial_boxes",
+  "info": {
+    "displayName": "Testimonial Box"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "testimonial_text": {
+      "type": "richtext"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_logo": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "user_evidence_logo": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "user_evidence_text": {
+      "type": "string"
+    },
+    "customer_role": {
+      "type": "string"
+    }
+  }
+}

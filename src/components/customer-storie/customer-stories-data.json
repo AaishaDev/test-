@@ -1,0 +1,66 @@
+{
+  "collectionName": "components_customer_storie_customer_stories_data",
+  "info": {
+    "displayName": "Customer Stories Data"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "tags": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "person_img": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "person_name": {
+      "type": "string"
+    },
+    "person_designation": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "logo": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "data_1_value": {
+      "type": "string"
+    },
+    "data_1_title": {
+      "type": "string"
+    },
+    "data_2_value": {
+      "type": "string"
+    },
+    "data_2_title": {
+      "type": "string"
+    },
+    "data_3_value": {
+      "type": "string"
+    },
+    "data_3_title": {
+      "type": "string"
+    }
+  }
+}

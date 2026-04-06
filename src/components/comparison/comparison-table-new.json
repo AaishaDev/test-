@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_comparison_comparison_table_new_s",
+  "info": {
+    "displayName": "Comparison Table (New)"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "comparison_pages_new": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::comparison-pages-new.comparison-pages-new"
+    }
+  }
+}

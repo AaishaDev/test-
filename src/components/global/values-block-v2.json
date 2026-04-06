@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_global_values_block_v2s",
+  "info": {
+    "displayName": "Values Block V2"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "Values_Block": {
+      "type": "component",
+      "component": "global.values-block-data",
+      "repeatable": true
+    },
+    "section_headline": {
+      "type": "string"
+    },
+    "section_subtext": {
+      "type": "string"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  },
+  "config": {}
+}

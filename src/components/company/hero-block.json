@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_company_hero_blocks",
+  "info": {
+    "displayName": "Contact Us Hero Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "left_item_title": {
+      "type": "string",
+      "required": true
+    },
+    "left_item_text": {
+      "type": "string",
+      "required": true
+    },
+    "right_item_title": {
+      "type": "string",
+      "required": true
+    },
+    "right_item_text": {
+      "type": "string",
+      "required": true
+    },
+    "desktop_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "mobile_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

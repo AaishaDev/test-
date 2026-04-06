@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_seo_editors",
+  "info": {
+    "displayName": "SEO Editor",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "editor": {
+      "type": "blocks",
+      "required": true
+    }
+  }
+}

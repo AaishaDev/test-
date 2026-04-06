@@ -1,0 +1,99 @@
+{
+  "collectionName": "components_global_three_cta_blocks",
+  "info": {
+    "displayName": "Three CTA Blocks",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "cta_image_1": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta_title_1": {
+      "type": "text",
+      "required": true
+    },
+    "cta_description_1": {
+      "type": "text",
+      "required": true
+    },
+    "cta_url_1": {
+      "type": "string",
+      "required": true
+    },
+    "cta_image_2": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta_title_2": {
+      "type": "text",
+      "required": true
+    },
+    "cta_description_2": {
+      "type": "text",
+      "required": true
+    },
+    "cta_url_2": {
+      "type": "string",
+      "required": true
+    },
+    "cta_image_3": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta_title_3": {
+      "type": "text",
+      "required": true
+    },
+    "cta_description_3": {
+      "type": "text",
+      "required": true
+    },
+    "cta_url_3": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

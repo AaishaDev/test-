@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_partners_product_feature_block_with_logo_data",
+  "info": {
+    "displayName": "Product Feature Block With Logo Data",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "logos": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "buttonname": {
+      "type": "string"
+    },
+    "buttonlink": {
+      "type": "string"
+    },
+    "logos_with_links": {
+      "displayName": "Logos",
+      "type": "component",
+      "repeatable": true,
+      "component": "partners.logo-link"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_podcasts_select_latest_single_podcasts",
+  "info": {
+    "displayName": "Select Latest Single Podcast"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "select_latest_podcast": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::podcast.podcast"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_faq_hero_block_without_images",
+  "info": {
+    "displayName": "Hero Block Without Image"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

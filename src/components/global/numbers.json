@@ -1,0 +1,49 @@
+{
+  "collectionName": "components_global_numbers",
+  "info": {
+    "displayName": "Numbers"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "number_1": {
+      "type": "string",
+      "required": true
+    },
+    "description_1": {
+      "type": "string",
+      "required": true
+    },
+    "number_2": {
+      "type": "string",
+      "required": true
+    },
+    "description_2": {
+      "type": "string",
+      "required": true
+    },
+    "number_3": {
+      "type": "string",
+      "required": true
+    },
+    "description_3": {
+      "type": "string",
+      "required": true
+    },
+    "number_4": {
+      "type": "string",
+      "required": true
+    },
+    "description_4": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

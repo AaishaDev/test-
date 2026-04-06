@@ -1,0 +1,99 @@
+{
+  "collectionName": "components_global_2_column_contents",
+  "info": {
+    "displayName": "2 Column Content",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "section_header": {
+      "type": "string"
+    },
+    "column_header": {
+      "type": "string"
+    },
+    "column_subtext": {
+      "type": "string"
+    },
+    "column_button_text": {
+      "type": "string"
+    },
+    "column_button_url": {
+      "type": "string"
+    },
+    "column_header2": {
+      "type": "string"
+    },
+    "column_subtext2": {
+      "type": "string"
+    },
+    "column_button_text2": {
+      "type": "string"
+    },
+    "column_button_url2": {
+      "type": "string"
+    },
+    "column_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "column_media2": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    },
+    "column_heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_feature_challenge_progress_blocks",
+  "info": {
+    "displayName": "Challenge Progress Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "headline": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "progress_bars": {
+      "displayName": "Challenge Progress",
+      "type": "component",
+      "repeatable": true,
+      "component": "global.challenge-progress"
+    }
+  }
+}

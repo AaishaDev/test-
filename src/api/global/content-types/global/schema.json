@@ -1,0 +1,109 @@
+{
+  "kind": "singleType",
+  "collectionName": "globals",
+  "info": {
+    "singularName": "global",
+    "pluralName": "globals",
+    "displayName": "Header",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "nav_feature_highlight_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "nav_resources_overview": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "nav_feature_highlight_title": {
+      "type": "string",
+      "required": true
+    },
+    "nav_product_description": {
+      "type": "text",
+      "required": true
+    },
+    "nav_resources_description": {
+      "type": "text",
+      "required": true
+    },
+    "nav_resources_title": {
+      "type": "string",
+      "required": true
+    },
+    "nav_product_more_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_product_list_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_resources_more_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_resources_list_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_company_overview": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "nav_company_title": {
+      "type": "string",
+      "required": true
+    },
+    "nav_company_description": {
+      "type": "text",
+      "required": true
+    },
+    "nav_company_more_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_company_list_text": {
+      "type": "string",
+      "required": true
+    },
+    "nav_feature_highlight_subtitle": {
+      "type": "string"
+    },
+    "nav_feature_highlight_button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    }
+  }
+}

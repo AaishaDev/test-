@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_partners_tab_data",
+  "info": {
+    "displayName": "Tab Data"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "tab_title": {
+      "type": "string"
+    },
+    "main_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "multi_logo": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "logos": {
+      "type": "component",
+      "component": "partners.logo-link",
+      "repeatable": true
+    }
+  }
+}

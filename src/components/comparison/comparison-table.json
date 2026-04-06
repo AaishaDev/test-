@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_comparison_comparison_tables",
+  "info": {
+    "displayName": "Comparison Table",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "table_data": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.table-data"
+    },
+    "category_type": {
+      "type": "string"
+    }
+  }
+}

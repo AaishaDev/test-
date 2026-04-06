@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_menu_feature_items",
+  "info": {
+    "displayName": "Feature Item"
+  },
+  "options": {},
+  "attributes": {
+    "alignment": {
+      "type": "enumeration",
+      "enum": [
+        "Left",
+        "Right"
+      ]
+    },
+    "featured_card": {
+      "type": "component",
+      "component": "feature-card.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

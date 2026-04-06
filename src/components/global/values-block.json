@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_global_values_blocks",
+  "info": {
+    "displayName": "Values Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "Values_Block": {
+      "type": "component",
+      "component": "global.values-block-data",
+      "repeatable": true
+    },
+    "section_headline": {
+      "type": "string"
+    },
+    "section_subtext": {
+      "type": "string"
+    }
+  }
+}

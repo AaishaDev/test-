@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_sliders_solutions_sliders",
+  "info": {
+    "displayName": "Solutions Slider"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "section_title": {
+      "type": "blocks"
+    },
+    "section_caption": {
+      "type": "blocks"
+    },
+    "industry_cards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::industry-card.industry-card"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    }
+  }
+}

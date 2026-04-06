@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_demo_form_pages",
+  "info": {
+    "displayName": "Demo Form Page",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "form_title": {
+      "type": "string"
+    },
+    "CTA_button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "form_description": {
+      "type": "text"
+    }
+  }
+}

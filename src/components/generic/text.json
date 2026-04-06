@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_generic_texts",
+  "info": {
+    "displayName": "text"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    }
+  }
+}

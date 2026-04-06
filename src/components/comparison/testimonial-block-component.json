@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_comparison_testimonial_block_components",
+  "info": {
+    "displayName": "Testimonial Block Component"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "block": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.testimonial"
+    }
+  }
+}

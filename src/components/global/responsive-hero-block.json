@@ -1,0 +1,50 @@
+{
+  "collectionName": "components_global_responsive_hero_blocks",
+  "info": {
+    "displayName": "Responsive Hero Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "headline": {
+      "type": "string"
+    },
+    "subhead": {
+      "type": "string"
+    },
+    "button1_text": {
+      "type": "string"
+    },
+    "button1_url": {
+      "type": "string"
+    },
+    "button2_text": {
+      "type": "string"
+    },
+    "button2_url": {
+      "type": "string"
+    },
+    "image_block": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "static_image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": true
+    }
+  }
+}

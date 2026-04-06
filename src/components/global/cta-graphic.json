@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_global_cta_graphics",
+  "info": {
+    "displayName": "CTAGraphic",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true,
+      "default": "How much will you grow?"
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "See how FieldPulse can take your business further."
+    },
+    "btn_left_text": {
+      "type": "string",
+      "required": true,
+      "default": "Book My Demo"
+    },
+    "btn_left_url": {
+      "type": "string",
+      "required": true,
+      "default": "#"
+    },
+    "btn_right_text": {
+      "type": "string",
+      "required": true,
+      "default": "Explore the Software"
+    },
+    "btn_right_url": {
+      "type": "string",
+      "required": true,
+      "default": "#"
+    }
+  }
+}

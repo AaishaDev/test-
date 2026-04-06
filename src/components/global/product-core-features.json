@@ -1,0 +1,74 @@
+{
+  "collectionName": "components_global_product_core_features",
+  "info": {
+    "displayName": "Product Core Features",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "tab_text_1": {
+      "type": "string",
+      "required": true
+    },
+    "tab_id_1": {
+      "type": "string",
+      "required": true
+    },
+    "tab_text_2": {
+      "type": "string",
+      "required": true
+    },
+    "tab_id_2": {
+      "type": "string",
+      "required": true
+    },
+    "tab_text_3": {
+      "type": "string",
+      "required": true
+    },
+    "tab_id_3": {
+      "type": "string",
+      "required": true
+    },
+    "btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "product_features_1": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product-feature.product-feature"
+    },
+    "product_features_2": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product-feature.product-feature"
+    },
+    "product_features_3": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product-feature.product-feature"
+    },
+    "product_all_features_2": {
+      "type": "text"
+    },
+    "product_all_features_1": {
+      "type": "text"
+    },
+    "product_all_features_3": {
+      "type": "text"
+    }
+  }
+}

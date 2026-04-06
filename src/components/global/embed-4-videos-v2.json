@@ -1,0 +1,53 @@
+{
+  "collectionName": "components_global_embed_4_videos_v2s",
+  "info": {
+    "displayName": "Embed 4 Videos V2"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "H2_small_header": {
+      "type": "string"
+    },
+    "H3_large_header": {
+      "type": "string"
+    },
+    "Body_text": {
+      "type": "string"
+    },
+    "CTA_button": {
+      "type": "component",
+      "component": "global.button",
+      "repeatable": false
+    },
+    "Default_video": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    },
+    "supporting_videos_pick_3s": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    }
+  },
+  "config": {}
+}

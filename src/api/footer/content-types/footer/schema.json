@@ -1,0 +1,137 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "Footer",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "product": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "company": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "features": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "solutions": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "resources": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "socials": {
+      "type": "component",
+      "component": "generic.image-text-url",
+      "repeatable": true
+    },
+    "phones": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "location_address": {
+      "type": "string",
+      "required": true
+    },
+    "location_icon": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "google_url": {
+      "type": "string",
+      "required": true
+    },
+    "apple_url": {
+      "type": "string",
+      "required": true
+    },
+    "privacy_url": {
+      "type": "string"
+    },
+    "terms_url": {
+      "type": "string"
+    },
+    "company_address": {
+      "type": "text"
+    },
+    "copyright_notice": {
+      "type": "string"
+    },
+    "comparisons": {
+      "type": "component",
+      "component": "generic.text-url-description",
+      "repeatable": true
+    },
+    "with_cta": {
+      "type": "boolean"
+    },
+    "cta_title": {
+      "type": "string"
+    },
+    "cta_description": {
+      "type": "string"
+    },
+    "cta_left_text": {
+      "type": "string"
+    },
+    "cta_left_url": {
+      "type": "string"
+    },
+    "cta_right_text": {
+      "type": "string"
+    },
+    "cta_right_url": {
+      "type": "string"
+    },
+    "cta_background_image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

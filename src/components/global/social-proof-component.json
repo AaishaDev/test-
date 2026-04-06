@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_global_social_proof_components",
+  "info": {
+    "displayName": "Social Proof Component",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "headline": {
+      "type": "string"
+    },
+    "bages": {
+      "displayName": "Badges",
+      "type": "component",
+      "repeatable": true,
+      "component": "generic.badges"
+    }
+  }
+}

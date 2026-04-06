@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_global_tabs",
+  "info": {
+    "displayName": "tab"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "title": {
+      "type": "string"
+    },
+    "tab_description": {
+      "type": "text"
+    }
+  }
+}

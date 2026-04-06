@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_contractor_calculato_section_calculations",
+  "info": {
+    "displayName": "Section Calculations"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "short_description": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "bullet_list": {
+      "type": "component",
+      "repeatable": true,
+      "component": "global.single-title"
+    },
+    "iosapp_url": {
+      "type": "string"
+    },
+    "androidapp_url": {
+      "type": "string"
+    },
+    "image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

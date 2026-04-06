@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_global_cta_graphic_with_images",
+  "info": {
+    "displayName": "CTAGraphic With Image"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_url": {
+      "type": "string"
+    },
+    "desktop_image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "mobile_image": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

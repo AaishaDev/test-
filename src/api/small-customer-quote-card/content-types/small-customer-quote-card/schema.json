@@ -1,0 +1,53 @@
+{
+  "kind": "collectionType",
+  "collectionName": "small_customer_quote_cards",
+  "info": {
+    "singularName": "small-customer-quote-card",
+    "pluralName": "small-customer-quote-cards",
+    "displayName": "Small Customer Quote Cards",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "quote_text": {
+      "type": "blocks"
+    },
+    "customer_name": {
+      "type": "string"
+    },
+    "customer_title_or_company": {
+      "type": "string"
+    },
+    "customer_logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "third_party_verification_logo": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "third_party_verification_text": {
+      "type": "string"
+    },
+    "small_customer_quotes_tag": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::small-customer-quotes-tag.small-customer-quotes-tag"
+    }
+  }
+}

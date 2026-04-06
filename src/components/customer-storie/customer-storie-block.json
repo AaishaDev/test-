@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_customer_storie_customer_storie_blocks",
+  "info": {
+    "displayName": "Customer Storie Block"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "block_data": {
+      "displayName": "Customer Stories Data",
+      "type": "component",
+      "repeatable": true,
+      "component": "customer-storie.customer-stories-data"
+    }
+  }
+}

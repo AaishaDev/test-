@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_global_results_ctas",
+  "info": {
+    "displayName": "Results + CTA",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "box_title": {
+      "type": "string"
+    },
+    "CTA_button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "box_description": {
+      "type": "text"
+    }
+  }
+}

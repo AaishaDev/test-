@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_pricing_supercharge_your_experiences",
+  "info": {
+    "displayName": "Pricing Showcase Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "btn_text": {
+      "type": "string"
+    },
+    "btn_url": {
+      "type": "string"
+    },
+    "tab": {
+      "displayName": "Tab",
+      "type": "component",
+      "repeatable": true,
+      "component": "pricing.tab"
+    }
+  }
+}

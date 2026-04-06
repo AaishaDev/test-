@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_feature_select_features",
+  "info": {
+    "displayName": "Select_Features"
+  },
+  "options": {},
+  "attributes": {
+    "select_features_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta_text": {
+      "type": "string"
+    },
+    "cta_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

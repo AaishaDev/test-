@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_global_single_titles",
+  "info": {
+    "displayName": "Single Title",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

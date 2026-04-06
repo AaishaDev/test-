@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_generic_text_url_descriptions",
+  "info": {
+    "displayName": "Text + Content + Url",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "text": {
+      "type": "text",
+      "required": false
+    },
+    "url": {
+      "type": "string"
+    },
+    "content": {
+      "type": "text"
+    }
+  }
+}

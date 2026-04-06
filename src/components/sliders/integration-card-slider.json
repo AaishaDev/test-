@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_sliders_integration_card_sliders",
+  "info": {
+    "displayName": "Integration Card Slider"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "blocks"
+    },
+    "component_caption": {
+      "type": "blocks"
+    },
+    "integration_partner_cards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::integration-partner-card.integration-partner-card"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "component_color": {
+      "type": "enumeration",
+      "enum": [
+        "grey",
+        "navy_blue"
+      ]
+    }
+  }
+}

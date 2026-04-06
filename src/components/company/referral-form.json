@@ -1,0 +1,46 @@
+{
+  "collectionName": "components_company_referral_forms",
+  "info": {
+    "displayName": "Referral Form",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string",
+      "default": "Referral Form",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true,
+      "default": "Please fill in the following information"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "background_desktop": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "background_mobile": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    }
+  }
+}

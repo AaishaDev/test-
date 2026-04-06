@@ -1,0 +1,71 @@
+{
+  "kind": "collectionType",
+  "collectionName": "terms",
+  "info": {
+    "singularName": "term",
+    "pluralName": "terms",
+    "displayName": "Terms",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "slug": {
+      "type": "uid"
+    },
+    "components": {
+      "type": "dynamiczone",
+      "components": [
+        "global.cta-graphic",
+        "seo.editor",
+        "seo.seo",
+        "shared.seo"
+      ]
+    },
+    "title_small": {
+      "type": "string"
+    },
+    "title_big": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "text_content_blocks": {
+      "type": "blocks"
+    },
+    "text_content_markdown": {
+      "type": "richtext"
+    },
+    "meta_title": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "string"
+    },
+    "canonical": {
+      "type": "string"
+    },
+    "index": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "kind": "singleType",
+  "collectionName": "header_v2s",
+  "info": {
+    "singularName": "header-v2",
+    "pluralName": "header-v2s",
+    "displayName": "Header V2"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "internal_name": {
+      "type": "string"
+    },
+    "logo_light": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "logo_dark": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cta_button": {
+      "type": "component",
+      "component": "cta.cta-button",
+      "repeatable": true
+    },
+    "nav_items": {
+      "type": "component",
+      "component": "menu.nav-items",
+      "repeatable": true
+    }
+  }
+}

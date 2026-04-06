@@ -1,0 +1,108 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customer_contents",
+  "info": {
+    "singularName": "customer-content",
+    "pluralName": "customer-contents",
+    "displayName": "Customer Content",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "QuoteCard",
+        "VideoClip"
+      ],
+      "required": true
+    },
+    "company": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::customer-company.customer-company"
+    },
+    "customer_individual": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::customer-individual.customer-individual"
+    },
+    "thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "quote_text": {
+      "type": "text"
+    },
+    "VideoClip": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Clip_Thumbnail": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "display_name": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "display_company": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "headshot_override": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "industries": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::industry-card.industry-card"
+    },
+    "features": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::feature.feature"
+    },
+    "solutions": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::solution.solution"
+    },
+    "integrations": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::partnersall.partnersall"
+    },
+    "metrics": {
+      "type": "component",
+      "repeatable": true,
+      "component": "global.performance-metrics-block"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "collectionName": "components_global_product_summary_blocks",
+  "info": {
+    "displayName": "Product Summary",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text"
+    },
+    "description": {
+      "type": "text"
+    },
+    "tab1_title": {
+      "type": "string",
+      "required": true
+    },
+    "tab1_description": {
+      "type": "string",
+      "required": true
+    },
+    "tab1_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "tab2_title": {
+      "type": "text",
+      "required": true
+    },
+    "tab2_description": {
+      "type": "text",
+      "required": true
+    },
+    "tab2_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "tab3_title": {
+      "type": "text",
+      "required": true
+    },
+    "tab3_description": {
+      "type": "text",
+      "required": true
+    },
+    "tab3_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bottom_left_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bottom_left_image_title": {
+      "type": "text",
+      "required": true
+    },
+    "bottom_left_image_description": {
+      "type": "text",
+      "required": true
+    },
+    "bottom_right_image": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "bottom_right_image_title": {
+      "type": "text",
+      "required": true
+    },
+    "bottom_right_image_description": {
+      "type": "text",
+      "required": true
+    },
+    "btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "tab4_title": {
+      "type": "string"
+    },
+    "tab4_description": {
+      "type": "text"
+    },
+    "tab4_image": {
+      "allowedTypes": [
+        "images"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "tab4_url": {
+      "type": "string"
+    }
+  }
+}

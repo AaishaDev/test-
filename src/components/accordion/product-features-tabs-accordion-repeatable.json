@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_accordion_product_features_tabs_accordion_repeatable_s",
+  "info": {
+    "displayName": "Product Features Tabs / Accordion (repeatable)",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "accordion_tabs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "accordion.select-feature-tabs"
+    },
+    "component_color": {
+      "type": "enumeration",
+      "enum": [
+        "grey",
+        "navy_blue"
+      ]
+    }
+  }
+}

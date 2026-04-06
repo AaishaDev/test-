@@ -1,0 +1,51 @@
+{
+  "collectionName": "components_global_resources_bento_components",
+  "info": {
+    "displayName": "Resources_Bento_component",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "H2_small_header": {
+      "type": "string"
+    },
+    "H3_large_header": {
+      "type": "string"
+    },
+    "Horizontal": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::resources-bento.resources-bento"
+    },
+    "Vertical": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::resources-bento.resources-bento"
+    },
+    "rectangles": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::resources-bento.resources-bento"
+    },
+    "squares": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::resources-bento.resources-bento"
+    },
+    "CTA_Button": {
+      "type": "string"
+    },
+    "p_subtext": {
+      "type": "text"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "section_headline": {
+      "type": "string"
+    },
+    "section_subtext": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_selected_product_feature_tabs",
+  "info": {
+    "displayName": "Accordion Feature Tabs(Repeatable Component)",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "selected_feature_title": {
+      "type": "string"
+    },
+    "selected_feature_caption": {
+      "type": "blocks"
+    },
+    "callout_data": {
+      "type": "component",
+      "repeatable": true,
+      "component": "global.title-image"
+    },
+    "selected_feature_image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

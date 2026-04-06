@@ -1,0 +1,42 @@
+{
+  "collectionName": "components_global_embedded_videos",
+  "info": {
+    "displayName": "Embedded Video",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "oembed": {
+      "type": "customField",
+      "customField": "plugin::oembed.oembed"
+    },
+    "video": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "storylane_embedded_videos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    }
+  }
+}

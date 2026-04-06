@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_solution_solutions_feature_with_categories",
+  "info": {
+    "displayName": "Solutions Feature with Category"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "solution_by_industry_features": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::solution-by-industry-feature.solution-by-industry-feature"
+    }
+  }
+}

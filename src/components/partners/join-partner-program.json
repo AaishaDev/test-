@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_partners_join_partner_programs",
+  "info": {
+    "displayName": "Join Partner Program"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

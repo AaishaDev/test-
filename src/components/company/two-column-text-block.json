@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_company_two_column_text_blocks",
+  "info": {
+    "displayName": "Two Column Text Block"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "left_column": {
+      "type": "component",
+      "component": "generic.text-description",
+      "repeatable": true,
+      "required": true
+    },
+    "right_column": {
+      "type": "component",
+      "component": "generic.text-description",
+      "repeatable": true,
+      "required": true
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    }
+  }
+}

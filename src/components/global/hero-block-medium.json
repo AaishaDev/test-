@@ -1,0 +1,61 @@
+{
+  "collectionName": "components_global_hero_block_mediums",
+  "info": {
+    "displayName": "Hero Block Medium",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title_small": {
+      "type": "string",
+      "required": false
+    },
+    "title_big": {
+      "type": "text",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "required": true
+    },
+    "btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "cover_desktop": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cover_mobile": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "g2_rating": {
+      "type": "component",
+      "repeatable": false,
+      "component": "ratings.g2-rating"
+    }
+  }
+}

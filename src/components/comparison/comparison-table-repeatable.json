@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_comparison_comparison_table_repeatable_s",
+  "info": {
+    "displayName": "Comparison Table(repeatable)"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "Table": {
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.comparison-table"
+    },
+    "title": {
+      "type": "string"
+    },
+    "competitor_name": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "kind": "collectionType",
+  "collectionName": "solutions_testimonial_by_industry_datas",
+  "info": {
+    "singularName": "solutions-testimonial-by-industry-data",
+    "pluralName": "solutions-testimonial-by-industry-datas",
+    "displayName": "Solutions Testimonial by Industrys",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "quote": {
+      "type": "text"
+    },
+    "name": {
+      "type": "string"
+    },
+    "data_1_value": {
+      "type": "string"
+    },
+    "data_1_title": {
+      "type": "string"
+    },
+    "data_2_value": {
+      "type": "string"
+    },
+    "data_2_title": {
+      "type": "string"
+    },
+    "button": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.button"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

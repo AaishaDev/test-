@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "competitor_news",
+  "info": {
+    "singularName": "competitor-new",
+    "pluralName": "competitor-news",
+    "displayName": "Competitor (New)",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks"
+    },
+    "website_url": {
+      "type": "string"
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "g2_rating": {
+      "displayName": "Competitor Score (New)",
+      "type": "component",
+      "repeatable": true,
+      "component": "comparison.competitor-score-new"
+    }
+  }
+}

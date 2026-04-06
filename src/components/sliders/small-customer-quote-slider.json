@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_global_small_customer_quote_sliders",
+  "info": {
+    "displayName": "Small Customer Quote Slider",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "blocks"
+    },
+    "small_customer_quote_cards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::small-customer-quote-card.small-customer-quote-card"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_global_challenge_progresses",
+  "info": {
+    "displayName": "Challenge Progress"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "percent_number": {
+      "type": "integer"
+    },
+    "percent_number_title": {
+      "type": "string"
+    }
+  }
+}

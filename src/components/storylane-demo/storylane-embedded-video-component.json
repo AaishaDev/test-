@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_storylane_demo_storylane_embedded_video_component_s",
+  "info": {
+    "displayName": "Storylane Embedded Video (Component)"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "storylane_embedded_videos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::storylane-embedded-video.storylane-embedded-video"
+    }
+  }
+}

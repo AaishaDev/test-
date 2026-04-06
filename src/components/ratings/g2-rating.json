@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_ratings_g2_ratings",
+  "info": {
+    "displayName": "G2 Rating"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "g2_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "rating": {
+      "type": "string"
+    },
+    "number_of_reviews": {
+      "type": "string"
+    }
+  }
+}

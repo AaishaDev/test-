@@ -1,0 +1,54 @@
+{
+  "collectionName": "components_global_feature_tabs_ui_images",
+  "info": {
+    "displayName": "Feature Tabs UI Images"
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean"
+    },
+    "overline": {
+      "type": "string"
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    },
+    "section_header": {
+      "type": "string"
+    },
+    "sub_text": {
+      "type": "string"
+    },
+    "feature_group": {
+      "type": "component",
+      "component": "feature.feature-group",
+      "repeatable": true
+    },
+    "mobile_padding_top_bottom": {
+      "type": "string"
+    },
+    "desktop_padding_top_bottom": {
+      "type": "string"
+    },
+    "background_color": {
+      "type": "string"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    }
+  },
+  "config": {}
+}

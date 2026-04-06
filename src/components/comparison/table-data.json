@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_comparison_table_data",
+  "info": {
+    "displayName": "Table Data",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "feature": {
+      "type": "string"
+    },
+    "field_pulse": {
+      "type": "string"
+    },
+    "competitor": {
+      "type": "string"
+    },
+    "rich_description": {
+      "type": "blocks"
+    }
+  }
+}

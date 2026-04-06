@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_feature_features_without_pages",
+  "info": {
+    "displayName": "features_without_pages"
+  },
+  "options": {},
+  "attributes": {
+    "feature_icon_navy": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "feature_icon_white": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "feature_screenshot": {
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ],
+      "type": "media",
+      "multiple": false
+    },
+    "feature_name": {
+      "type": "string"
+    },
+    "CTA_button": {
+      "type": "string"
+    }
+  }
+}

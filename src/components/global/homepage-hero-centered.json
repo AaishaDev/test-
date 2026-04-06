@@ -1,0 +1,82 @@
+{
+  "collectionName": "components_global_homepage_hero_centereds",
+  "info": {
+    "displayName": "Homepage Hero Centered",
+    "icon": "dashboard"
+  },
+  "options": {},
+  "attributes": {
+    "H1_Select": {
+      "type": "boolean"
+    },
+    "Overline": {
+      "type": "string"
+    },
+    "heading_tag": {
+      "type": "enumeration",
+      "enum": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5",
+        "h6"
+      ]
+    },
+    "Large_Title": {
+      "type": "string"
+    },
+    "Subtitle": {
+      "type": "string"
+    },
+    "heading_max_width": {
+      "type": "string"
+    },
+    "subtitle_max_width": {
+      "type": "string"
+    },
+    "button_left_text": {
+      "type": "string"
+    },
+    "button_left_url": {
+      "type": "string"
+    },
+    "button_right_text": {
+      "type": "string"
+    },
+    "button_right_url": {
+      "type": "string"
+    },
+    "Media_Carousel": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "mobile_media": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "visibility": {
+      "type": "enumeration",
+      "enum": [
+        "preview",
+        "prod"
+      ]
+    }
+  },
+  "config": {}
+}

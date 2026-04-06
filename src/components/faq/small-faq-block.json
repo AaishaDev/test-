@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_faq_small_faq_blocks",
+  "info": {
+    "displayName": "Small FAQ Block",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "faqs": {
+      "displayName": "faqs",
+      "type": "component",
+      "repeatable": true,
+      "component": "faq.faqs"
+    }
+  }
+}

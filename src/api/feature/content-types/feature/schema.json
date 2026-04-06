@@ -1,0 +1,199 @@
+{
+  "kind": "collectionType",
+  "collectionName": "features",
+  "info": {
+    "singularName": "feature",
+    "pluralName": "features",
+    "displayName": "Product Features",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "components": {
+      "type": "dynamiczone",
+      "components": [
+        "feature.info-hero-block",
+        "layout.margin",
+        "global.product-feature-block",
+        "feature.small-faq-block",
+        "global.global-cta-graphic",
+        "global.global-customer-story-slider",
+        "seo.editor",
+        "seo.seo",
+        "blogs.select-all-blog",
+        "blogs.select-latest-single-blog",
+        "book-demo.hero-block",
+        "careers.hero-block",
+        "careers.ready-to-join-our-crew",
+        "careers.social-media",
+        "company.contact-us-form",
+        "company.hero-block",
+        "company.leadership-slide",
+        "company.leadership-slider",
+        "company.referral-form",
+        "company.text-block",
+        "company.two-column-text-block",
+        "contractor-calculato.hero-block",
+        "contractor-calculato.section-calculations",
+        "contractor-calculato.section-invoices-and-payment",
+        "customer-storie.customer-storie-block",
+        "customer-storie.customer-stories-data",
+        "faq.content-cta-block",
+        "faq.faqs",
+        "faq.hero-block-without-image",
+        "faq.small-faq-block",
+        "generic.customer-story-slide",
+        "generic.image-block",
+        "generic.image-text-description-url",
+        "generic.image-text-url",
+        "generic.product-core-feature",
+        "generic.product-feature-accordion",
+        "generic.text-and-image-content-block",
+        "generic.text-description",
+        "generic.text-url-description",
+        "generic.text",
+        "global.button",
+        "global.cta-graphic-with-image",
+        "global.cta-graphic",
+        "global.customer-story-slider",
+        "global.embedded-video",
+        "global.hero-block-image",
+        "global.hero-block-large",
+        "global.hero-block-medium-bullet-point",
+        "global.hero-block-medium",
+        "global.icon-box",
+        "global.integrations",
+        "global.large-testimonial-image-left-block",
+        "global.large-testimonial-image-right",
+        "global.logos-carousel",
+        "global.numbers",
+        "global.product-core-features",
+        "global.product-feature-block-content",
+        "global.product-feature",
+        "global.product-summary-block",
+        "global.single-title",
+        "global.three-cta-blocks",
+        "global.title-description-image",
+        "global.value-proposition-white",
+        "mobile-app.mobile-app-hero-block",
+        "mobile-app.mobile-product-feature-data",
+        "mobile-app.mobile-product-feature",
+        "partners.feature-block-data",
+        "partners.hero-block-partners",
+        "partners.join-partner-program",
+        "partners.product-feature-block-with-logo-data",
+        "partners.tab-block",
+        "partners.tab-data",
+        "partners.value-proposition-block",
+        "podcasts.hosted-by",
+        "podcasts.select-all-podcast",
+        "podcasts.select-latest-single-podcast",
+        "pricing.supercharge-your-experience",
+        "pricing.tab",
+        "resources.hero-resources",
+        "resources.select-latest-article",
+        "resources.select-latest-podcast",
+        "resources.select-latest-youtube",
+        "resources.select-webinars",
+        "solution.select-testimonial-by-industry-data",
+        "solution.select-testimonial-by-industry",
+        "solution.solutions-feature-with-category",
+        "testimonials.large-testimonial-block",
+        "sliders.testimonial-slider",
+        "global.social-proof-component",
+        "feature.challenge-progress-block",
+        "shared.seo",
+        "accordion.product-features-tabs-accordion-repeatable",
+        "global.headline-text",
+        "storylane-demo.storylane-embedded-video-component",
+        "sliders.integration-card-slider",
+        "sliders.small-customer-quote-slider",
+        "sliders.solutions-slider",
+        "sliders.testimonial-box",
+        "comparison.card",
+        "comparison.comparison-card",
+        "comparison.comparison-company-ratings-repeatable",
+        "comparison.comparison-company-ratings",
+        "comparison.comparison-rating",
+        "comparison.comparison-table-new",
+        "comparison.comparison-table-repeatable",
+        "comparison.comparison-table",
+        "comparison.competitor-score-new",
+        "comparison.table-data-new",
+        "comparison.table-data",
+        "comparison.testimonial-block-component-repeatable",
+        "comparison.testimonial-block-component",
+        "comparison.testimonial",
+        "global.gated-tool",
+        "pricing.pricing-package",
+        "global.home-centered-hero-bullets"
+      ]
+    },
+    "slug": {
+      "type": "uid"
+    },
+    "page_type": {
+      "type": "enumeration",
+      "enum": [
+        "customers",
+        "external"
+      ],
+      "default": "external"
+    },
+    "meta_title": {
+      "type": "string"
+    },
+    "h1": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "string"
+    },
+    "canonical": {
+      "type": "string"
+    },
+    "feature_icon_navy": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "feature_icon_white": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "feature_snippet": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files"
+      ]
+    },
+    "feature_name": {
+      "type": "string",
+      "required": false
+    },
+    "url": {
+      "type": "string",
+      "required": false
+    },
+    "index": {
+      "type": "boolean"
+    }
+  }
+}

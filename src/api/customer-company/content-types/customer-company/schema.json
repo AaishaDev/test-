@@ -1,0 +1,43 @@
+{
+  "kind": "collectionType",
+  "collectionName": "customer_companies",
+  "info": {
+    "singularName": "customer-company",
+    "pluralName": "customer-companies",
+    "displayName": "Customer Company",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "company": {
+      "type": "string",
+      "maxLength": 120,
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "website": {
+      "type": "string"
+    },
+    "customer_individual": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::customer-individual.customer-individual"
+    },
+    "quote_text": {
+      "type": "text"
+    },
+    "testimonial_quote": {
+      "type": "blocks"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_resources_select_webinars",
+  "info": {
+    "displayName": "Select Webinars",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "select_webinars": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::webinar.webinar"
+    },
+    "title": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_resources_select_latest_articles",
+  "info": {
+    "displayName": "Select Latest Article",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "string"
+    },
+    "view_all_link": {
+      "type": "string"
+    },
+    "select_lastest_blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog"
+    }
+  }
+}

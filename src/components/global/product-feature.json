@@ -1,0 +1,39 @@
+{
+  "collectionName": "components_global_product_features",
+  "info": {
+    "displayName": "Product Feature",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "left_btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "left_btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "right_btn_text": {
+      "type": "string",
+      "required": true
+    },
+    "right_btn_url": {
+      "type": "string",
+      "required": true
+    },
+    "accordions": {
+      "type": "component",
+      "repeatable": true,
+      "component": "generic.product-feature-accordion"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_global_customer_story_sliders",
+  "info": {
+    "displayName": "Customer Story Slider",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "slides": {
+      "type": "component",
+      "repeatable": true,
+      "component": "generic.customer-story-slide"
+    }
+  }
+}

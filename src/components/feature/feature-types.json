@@ -1,0 +1,23 @@
+{
+  "collectionName": "components_feature_feature_types",
+  "info": {
+    "displayName": "feature_types"
+  },
+  "options": {},
+  "attributes": {
+    "feature_type_category": {
+      "type": "string"
+    },
+    "features_with_pages": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::feature.feature"
+    },
+    "features_without_pages": {
+      "displayName": "features_without_pages",
+      "type": "component",
+      "repeatable": true,
+      "component": "feature.features-without-pages"
+    }
+  }
+}

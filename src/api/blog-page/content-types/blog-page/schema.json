@@ -1,0 +1,120 @@
+{
+  "kind": "singleType",
+  "collectionName": "blog_pages",
+  "info": {
+    "singularName": "blog-page",
+    "pluralName": "blog-pages",
+    "displayName": "Blog Page",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "preview-button": {
+      "listViewColumn": false
+    }
+  },
+  "attributes": {
+    "components": {
+      "type": "dynamiczone",
+      "components": [
+        "blogs.select-latest-single-blog",
+        "blogs.select-all-blog",
+        "layout.margin",
+        "global.global-cta-graphic",
+        "seo.editor",
+        "seo.seo",
+        "book-demo.hero-block",
+        "careers.hero-block",
+        "careers.ready-to-join-our-crew",
+        "careers.social-media",
+        "company.contact-us-form",
+        "company.hero-block",
+        "company.leadership-slide",
+        "company.leadership-slider",
+        "company.referral-form",
+        "company.text-block",
+        "company.two-column-text-block",
+        "contractor-calculato.hero-block",
+        "contractor-calculato.section-calculations",
+        "contractor-calculato.section-invoices-and-payment",
+        "customer-storie.customer-storie-block",
+        "customer-storie.customer-stories-data",
+        "faq.content-cta-block",
+        "faq.faqs",
+        "faq.hero-block-without-image",
+        "faq.small-faq-block",
+        "feature.info-hero-block",
+        "feature.small-faq-block",
+        "global.button",
+        "global.cta-graphic-with-image",
+        "global.cta-graphic",
+        "global.customer-story-slider",
+        "global.embedded-video",
+        "global.global-customer-story-slider",
+        "global.hero-block-image",
+        "global.hero-block-large",
+        "global.hero-block-medium-bullet-point",
+        "global.hero-block-medium",
+        "global.icon-box",
+        "global.integrations",
+        "global.large-testimonial-image-left-block",
+        "global.large-testimonial-image-right",
+        "global.logos-carousel",
+        "global.numbers",
+        "global.product-core-features",
+        "global.product-feature-block-content",
+        "global.product-feature-block",
+        "global.product-feature",
+        "global.product-summary-block",
+        "global.single-title",
+        "global.three-cta-blocks",
+        "global.title-description-image",
+        "global.value-proposition-white",
+        "mobile-app.mobile-app-hero-block",
+        "mobile-app.mobile-product-feature-data",
+        "mobile-app.mobile-product-feature",
+        "partners.feature-block-data",
+        "partners.hero-block-partners",
+        "partners.join-partner-program",
+        "partners.product-feature-block-with-logo-data",
+        "partners.tab-block",
+        "partners.tab-data",
+        "partners.value-proposition-block",
+        "podcasts.hosted-by",
+        "podcasts.select-all-podcast",
+        "podcasts.select-latest-single-podcast",
+        "pricing.supercharge-your-experience",
+        "pricing.tab",
+        "resources.hero-resources",
+        "resources.select-latest-article",
+        "resources.select-latest-podcast",
+        "resources.select-latest-youtube",
+        "resources.select-webinars",
+        "solution.select-testimonial-by-industry-data",
+        "solution.select-testimonial-by-industry",
+        "solution.solutions-feature-with-category",
+        "feature.simple-feature-tabs",
+        "global.gated-tool",
+        "pricing.pricing-package",
+        "global.home-centered-hero-bullets"
+      ]
+    },
+    "meta_title": {
+      "type": "string"
+    },
+    "meta_description": {
+      "type": "string"
+    },
+    "canonical": {
+      "type": "string"
+    },
+    "index": {
+      "type": "boolean"
+    },
+    "h1": {
+      "type": "string"
+    }
+  }
+}

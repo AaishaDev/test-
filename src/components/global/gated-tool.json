@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_global_gated_tools",
+  "info": {
+    "displayName": "Gated Tool",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "published": {
+      "type": "boolean",
+      "default": false
+    },
+    "heading": {
+      "type": "string",
+      "displayName": "Heading"
+    },
+    "title": {
+      "type": "string",
+      "displayName": "Title"
+    },
+    "description": {
+      "type": "text",
+      "displayName": "Description"
+    },
+    "Inputs": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.inputs",
+      "displayName": "Inputs"
+    },
+    "Demo_Form_Page": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.demo-form-page",
+      "displayName": "Demo Form Page"
+    },
+    "Results_CTA": {
+      "type": "component",
+      "repeatable": false,
+      "component": "global.results-cta",
+      "displayName": "Results + CTA"
+    }
+  }
+}
